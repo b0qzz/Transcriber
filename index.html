@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Local Transcriber</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f7f6; color: #333; margin: 40px auto; max-width: 700px; }
+        h1 { color: #1a535c; }
+        #container { background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        #file-input { display: block; margin-top: 10px; }
+        #transcribe-btn { background: #1a535c; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-top: 10px; }
+        #transcribe-btn:disabled { background: #999; }
+        #status { margin-top: 15px; color: #444; font-style: italic; }
+        #result-box { background: #f9f9f9; border: 1px solid #ddd; padding: 20px; margin-top: 20px; border-radius: 5px; white-space: pre-wrap; }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>🎙️ My Local Transcriber</h1>
+        <p>Select an audio file to transcribe locally using Whisper.</p>
+        <input type="file" id="file-input" accept="audio/*">
+        <button id="transcribe-btn">Transcribe</button>
+        <div id="status"></div>
+        <h3>Transcription Output:</h3>
+        <div id="result-box">Your transcription will appear here...</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
